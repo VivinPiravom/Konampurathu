@@ -683,7 +683,7 @@ border: none;
 }
 
 /* dark mode glass */
-@media (max-width: 950px) 
+@media (max-width: 1000px) 
 {
   .hometool 
     {
