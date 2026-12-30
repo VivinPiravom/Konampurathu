@@ -639,6 +639,7 @@
   border: 1px solid #ddd;
   border-radius: 10px;
   background: white;
+  position:relative;
 }
 .pdf-container iframe
 {
@@ -693,6 +694,7 @@ display : block;
     .pdf-container
     {
       height: 75vh;
+      overflow:auto;
     }
 
   .mobile-toolbar 
