@@ -357,6 +357,8 @@
   }
   .image-icon
   {
+    height : 70px;
+    width : 70px;
     max-width: 75px;
     flex: 1 1 90px;
     border-radius: 50%;
@@ -367,9 +369,18 @@
   }
    .image-icon img
   {
-    width: 100%;
-    height: 90%;
+     width: 100%;
+
+    height: 100%;
+
     object-fit: cover;
+
+    object-position: center;
+
+    border-radius: 50%;
+
+    display: block;
+    
   }
   .image-icon:hover
   {
