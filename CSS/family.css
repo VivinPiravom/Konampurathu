@@ -366,21 +366,17 @@
     border: 2px solid #ffffff;
     box-shadow: 0 2px 8px rgba(0,0,0,0.25);
     cursor: pointer;
+   flex-shrink: 0;
   }
    .image-icon img
   {
      width: 100%;
-
     height: 100%;
-
-    object-fit: cover;
-
+    object-fit: contain;
     object-position: center;
-
     border-radius: 50%;
-
     display: block;
-    
+   
   }
   .image-icon:hover
   {
