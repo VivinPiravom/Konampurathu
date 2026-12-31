@@ -694,8 +694,9 @@ display : block;
     .pdf-container
     {
       height: 75vh;
-      overflow:auto;
-      object-fit:fill;
+      overflow:hidden;
+      width:100%;
+      
     }
 
   .mobile-toolbar 
