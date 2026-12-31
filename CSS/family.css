@@ -695,6 +695,7 @@ display : block;
     {
       height: 75vh;
       overflow:auto;
+      object-fit:fill;
     }
 
   .mobile-toolbar 
