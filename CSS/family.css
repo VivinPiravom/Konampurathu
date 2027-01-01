@@ -374,7 +374,7 @@
     height: 100%;
     object-fit: contain;
     object-position: center;
-    border-radius: 50%;
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70% ;
     display: block;
    
   }
